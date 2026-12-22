@@ -1,0 +1,11 @@
+GITHUB PAGES UPDATE
+Repository: muhommedjoinal/muhommedjoinal.github.io
+Branch: main
+
+Upload/replace BOTH files in the repository root:
+1. index.html
+2. Muhommed_Joinal_Abedin_CV_updated.pdf
+
+The Download CV button in index.html points to the exact PDF filename above.
+Do not rename either file. Keep README.md unchanged.
+After committing, wait for GitHub Pages to deploy and test the website's Download CV button.
